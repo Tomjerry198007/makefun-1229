@@ -1,8 +1,8 @@
-"""Monday alarm excuse, polished pass."""
+"""Umbrella resignation, settled wording."""
 
 import os
 
-LINE = "Monday didn't eat my alarm; it chewed the snooze button, swallowed my excuses, and left me awake in yesterday's shirt."
+LINE = "I didn't break; I resigned mid-storm after you used me as a sword, a cane, and finally a lightning rod with a handle."
 
 
 def main():
