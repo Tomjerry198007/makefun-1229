@@ -1,8 +1,8 @@
-"""Grilled cheese method, serving version."""
+"""Pancake batter notes, ready to fry."""
 
 import os
 
-LINE = "Butter sourdough outside, layer sharp cheddar and mozzarella with a pinch of mustard powder, grill low 3 minutes per side until the crust shatters and cheese pulls in one sheet."
+LINE = "Whisk 1 cup flour, 1 tbsp sugar, 2 tsp baking powder and salt with 3/4 cup milk, 1 egg and melted butter; rest 5 minutes, fry until bubbles pop, flip once, serve immediately."
 
 
 def main():
