@@ -1,8 +1,8 @@
-"""Umbrella resignation, settled wording."""
+"""Grilled cheese method, serving version."""
 
 import os
 
-LINE = "I didn't break; I resigned mid-storm after you used me as a sword, a cane, and finally a lightning rod with a handle."
+LINE = "Butter sourdough outside, layer sharp cheddar and mozzarella with a pinch of mustard powder, grill low 3 minutes per side until the crust shatters and cheese pulls in one sheet."
 
 
 def main():
